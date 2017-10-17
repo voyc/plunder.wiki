@@ -10,6 +10,7 @@ Welcome to the plunder wiki!
     * svc/comm framework
     * browser history
     * observer
+* fx, now separate project
 
 ### todo
 * messaging
